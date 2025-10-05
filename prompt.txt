@@ -1,0 +1,37 @@
+Du bist Python Programmierer. 
+Ich benötige ein Python Programm, dass nach einer vorgegebenen Zeit eine Meldung auf den Desktop ausgibt. 
+Diese Meldung muss alle geöffneten Programme überlagern. Die vorgegebene Zeit und die Meldung soll 
+in einer GUI vorgegeben werden. Die Meldung soll ebenfalls in einer GUI erscheinen.
+
+Füge zusätzlich einen Button "OK" im Meldungsfenster hinzu. 
+Beim drücken des Buttons "OK" wird der Timer neu gestartet. 
+Es muss jedoch keine neue Zeit und keine neue Nachricht eingeben werden.
+
+
+Um dein Python-Programm als .exe-Datei zu exportieren, kannst du das Tool pyinstaller verwenden. Hier ist eine Schritt-für-Schritt-Anleitung:
+✅ Voraussetzungen
+Python installiert (z. B. über https://www.python.org/downloads/)
+pip installiert (normalerweise mit Python enthalten)
+🛠️ Schritt 1: pyinstaller installieren
+Öffne die Eingabeaufforderung (CMD) oder PowerShell und gib ein:
+pip install pyinstaller
+🛠️ Schritt 2: Dein Python-Skript vorbereiten
+Speichere deinen Code z. B. als nachricht_timer.py.
+🛠️ Schritt 3: .exe erstellen
+Führe folgenden Befehl aus:
+pyinstaller --onefile --windowed nachricht_timer.py
+Erklärung:
+--onefile: erstellt eine einzelne .exe-Datei
+--windowed: verhindert, dass beim Start ein Konsolenfenster erscheint (wichtig für GUI-Apps)
+📁 Ergebnis
+Nach der Ausführung findest du die .exe-Datei im Ordner:
+dist/nachricht_timer.exe
+Du kannst diese Datei nun auf anderen Windows-Rechnern ausführen – auch ohne Python installiert zu haben.
+💡 Optional: Icon hinzufügen
+Falls du ein eigenes Icon verwenden möchtest:
+pyinstaller --onefile --windowed --icon=deinicon.ico nachricht-timer.py
+Möchtest du, dass ich dir eine .ico-Datei generiere oder ein Installationspaket mit Setup-Assistent erstelle?
+Siehe Anhang
+
+Verwende ein Tool wie https://convertico.com/ oder https://icoconvert.com/, um es in .ico umzuwandeln.
+Thorsten Tschoep
